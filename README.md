@@ -81,4 +81,3 @@ Open `http://127.0.0.1:8000/`.
 
 ---
 
-Original project © 2026 Akshat Sharma. See [LICENSE](./LICENSE).
